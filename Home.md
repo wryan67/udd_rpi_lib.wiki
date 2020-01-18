@@ -31,6 +31,13 @@ libraries into the system folders.
     $ cd udd_rpi_lib
     $ sudo make install
 
+
+## Wiring Diagrams
+
+The spreadsheet "wiringDiagrams.xlsx" in the readme folder contains example wiring diagrams for the supported devices.  
+
+* [ST7789 Wiring Diagram](https://raw.githubusercontent.com/wryan67/udd_rpi_lib/master/readme/wiringDiagram_st7789.png)
+
 ## Examples
 
 There are two demos, one using a single display, and one using two displays.  You need to be in the bin folder when running the demos as the images are codes with relative paths.
