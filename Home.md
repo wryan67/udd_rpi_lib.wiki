@@ -2,6 +2,7 @@ This library currently supports these display chips at any resolution or rotatio
 
 * ST7789
 * ST7735
+* ws2811, ws2812, ws2812 [NeoPixel matrix]
 
 ## Requirements
 On your Raspberry Pi, please use the raspi-config program to enable the SPI interface.
@@ -31,7 +32,7 @@ libraries into the system folders.
 
     $ cd ~/projects { or wherever you keep downloads }
     $ cd udd_rpi_lib
-    $ sudo make install
+    $ make install
 
 
 ## Wiring Diagrams
