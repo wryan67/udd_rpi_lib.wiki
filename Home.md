@@ -39,6 +39,7 @@ libraries into the system folders.
 
 The spreadsheet "wiringDiagrams.xlsx" in the readme folder contains example wiring diagrams for the supported devices.  
 
+* [ST7789 Circuit Diagram](https://raw.githubusercontent.com/wryan67/udd_rpi_lib/master/readme/circuit%20diagram.png)
 * [ST7789 Wiring Diagram](https://raw.githubusercontent.com/wryan67/udd_rpi_lib/master/readme/wiringDiagram_st7789.png)
 
 ## Examples
