@@ -11,7 +11,7 @@ On your Raspberry Pi, please use the raspi-config program to enable the SPI inte
 
 
 ## Prerequisites
-Please install these packages:
+Please install the following packages.  Note that the ads1115 library is only needed for the NeoPixel demo program.  
 
 > * [WiringPi](http://wiringpi.com/)
 > * [https://github.com/wryan67/neopixel_rpi_lib.git](https://github.com/wryan67/neopixel_rpi_lib.git)
