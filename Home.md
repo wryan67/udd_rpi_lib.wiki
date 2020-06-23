@@ -10,7 +10,7 @@ On your Raspberry Pi, please use the raspi-config program to enable the SPI inte
 	$ sudo raspi-config
 
 
-## Prerequisite
+## Prerequisites
 Please install these packages:
 
 > * [WiringPi](http://wiringpi.com/)
