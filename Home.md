@@ -10,13 +10,14 @@ On your Raspberry Pi, please use the raspi-config program to enable the SPI inte
 	$ sudo raspi-config
 
 
-## Prerequisites
+## Prerequisite
+Please install these packages:
 
-There are two prerequisites that you will need to install before using this library:
+> [WiringPi](http://wiringpi.com/)
+> [https://github.com/wryan67/neopixel_rpi_lib.git](https://github.com/wryan67/neopixel_rpi_lib.git)
+> [https://github.com/wryan67/neopixel_rpi_lib.git](https://github.com/wryan67/neopixel_rpi_lib.git)
 
-* WiringPi: This library uses [WiringPi](http://wiringpi.com/), so, you'll need make sure you 
-have WiringPi installed before you can successfully compile this library.  
-* NeoPixelRpi:  This library uses the [NeoPixelRpi](https://github.com/wryan67/neopixel_rpi_lib.git) library. Follow the instructions on that github project to install the library.
+
 
 ## Download
 Use git to download the software from github.com:
