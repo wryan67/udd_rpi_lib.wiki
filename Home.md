@@ -13,9 +13,9 @@ On your Raspberry Pi, please use the raspi-config program to enable the SPI inte
 ## Prerequisite
 Please install these packages:
 
-> [WiringPi](http://wiringpi.com/)
-> [https://github.com/wryan67/neopixel_rpi_lib.git](https://github.com/wryan67/neopixel_rpi_lib.git)
-> [https://github.com/wryan67/neopixel_rpi_lib.git](https://github.com/wryan67/neopixel_rpi_lib.git)
+> * [WiringPi](http://wiringpi.com/)
+> * [https://github.com/wryan67/neopixel_rpi_lib.git](https://github.com/wryan67/neopixel_rpi_lib.git)
+> * [https://github.com/wryan67/ads1115_rpi_lib.git](https://github.com/wryan67/ads1115_rpi_lib.git)
 
 
 
