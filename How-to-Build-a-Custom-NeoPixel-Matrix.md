@@ -43,7 +43,7 @@ Install the NeoPixels.  Through trial and error, I came up with a system that wo
 85
 ![build-85](https://raw.githubusercontent.com/wryan67/udd_rpi_lib/master/readme/Custom%20NeoPixel%20Matrix/build-85.jpg)
 
-90
-![build-90](https://raw.githubusercontent.com/wryan67/udd_rpi_lib/master/readme/Custom%20NeoPixel%20Matrix/build-90.mp4)
+Short video
+[build-90](https://raw.githubusercontent.com/wryan67/udd_rpi_lib/master/readme/Custom%20NeoPixel%20Matrix/build-90.mp4)
 
 
