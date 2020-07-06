@@ -58,6 +58,6 @@ Photo 11
 ![build-85](https://raw.githubusercontent.com/wryan67/udd_rpi_lib/master/readme/Custom%20NeoPixel%20Matrix/build-85.jpg)
 
 Finally, a short video demo:
-[build-90](https://raw.githubusercontent.com/wryan67/udd_rpi_lib/master/readme/Custom%20NeoPixel%20Matrix/build-90.mp4)
+[build-90](https://m.youtube.com/watch?v=FlzBYfZNvE0)
 
 
