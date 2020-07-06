@@ -3,7 +3,7 @@ This library currently supports these display chips at any resolution or rotatio
 * ST7789 - [Example Product](https://www.amazon.com/dp/B081Q79X2F)
 * ST7735 - [Example Product](https://www.amazon.com/dp/B077Z7DWW1)
 * ws2811, ws2812, ws2812 [NeoPixel matrix]
-* https://github.com/wryan67/udd_rpi_lib/wiki/How-to-Build-a-Custom-NeoPixel-Matrix
+* Wiki how: [https://github.com/wryan67/udd_rpi_lib/wiki/How-to-Build-a-Custom-NeoPixel-Matrix](https://github.com/wryan67/udd_rpi_lib/wiki/How-to-Build-a-Custom-NeoPixel-Matrix)
 
 ## Requirements
 On your Raspberry Pi, please use the raspi-config program to enable the SPI interface.
