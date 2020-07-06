@@ -33,27 +33,31 @@ photo 5
 ![build-40](https://raw.githubusercontent.com/wryan67/udd_rpi_lib/master/readme/Custom%20NeoPixel%20Matrix/build-40.jpg)
 
 
-In the sixth photo, you can see the top bridge I made using the ground leds, bending each one in an L shape across the top to meet the next ground lead in the row.
+In the sixth and seventh photos, you can see the top bridge I made using the ground leds, bending each one in an L shape across the top to meet the next ground lead in the row.  Also in this photo, you can see the line of positive rail that I made using the positive leads, by bending them in an L shape as well.
 
 photo 6
 ![build-45](https://raw.githubusercontent.com/wryan67/udd_rpi_lib/master/readme/Custom%20NeoPixel%20Matrix/build-45.jpg)
 
+photo 7
 ![build-50](https://raw.githubusercontent.com/wryan67/udd_rpi_lib/master/readme/Custom%20NeoPixel%20Matrix/build-50.jpg)
 
+This eighth photo is just to give you an idea of how think the webbing is.  The LED's are laying on the table next to a standar bread board and the lead webbing is not much taller than the breadboard.  Also, you can see the two capacitors, which could also be laying flat rather than standing up like they are in this photo.
 
-60
+Photo 8
 ![build-60](https://raw.githubusercontent.com/wryan67/udd_rpi_lib/master/readme/Custom%20NeoPixel%20Matrix/build-60.jpg)
 
-70
+Photo's 9, 10, and 11 are the finished product.
+
+Photo 9
 ![build-70](https://raw.githubusercontent.com/wryan67/udd_rpi_lib/master/readme/Custom%20NeoPixel%20Matrix/build-70.jpg)
 
-80
+Photo 10
 ![build-80](https://raw.githubusercontent.com/wryan67/udd_rpi_lib/master/readme/Custom%20NeoPixel%20Matrix/build-80.jpg)
 
-85
+Photo 11
 ![build-85](https://raw.githubusercontent.com/wryan67/udd_rpi_lib/master/readme/Custom%20NeoPixel%20Matrix/build-85.jpg)
 
-Short video demo:
+Finally, a short video demo:
 [build-90](https://raw.githubusercontent.com/wryan67/udd_rpi_lib/master/readme/Custom%20NeoPixel%20Matrix/build-90.mp4)
 
 
