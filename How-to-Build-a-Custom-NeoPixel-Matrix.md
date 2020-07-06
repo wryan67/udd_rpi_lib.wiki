@@ -10,26 +10,36 @@ https://github.com/wryan67/udd_rpi_lib/blob/master/readme/Custom%20NeoPixel%20Ma
 ## Step 3:
 Install the NeoPixels.  Through trial and error, I came up with a system that works pretty well, You can put in 10 pixels in about 20 minutes, once you get past the learning curve.  These pics should help get you started:
 
-10
+I found that installing the LED's one row at a time, worked pretty well.  I also stopped and tested each row to make sure I hadn't made a mistake. 
+ Invariably I would forget to connect either the +voltage or ground circuit. Note that every other row is opposite.  The pixels I bought had two short leads and two long leads.  In the first photo, I have the short leads on the left, so the previous and next row will have the short leads on the right.  I installed a 22 mfd capacitor ever 50 pixels or so, but no resistors, so I can't run them at full brightness (255) or else they will over heat and burn out. 
+
+Also, I would start out pulling the middle two leads down, as shown in the first and second photo, which are the same, just from different angles.  
+
+Photo 1
 ![build-10](https://raw.githubusercontent.com/wryan67/udd_rpi_lib/master/readme/Custom%20NeoPixel%20Matrix/build-10.jpg)
 
-15
+Photo 2
 ![build-15](https://raw.githubusercontent.com/wryan67/udd_rpi_lib/master/readme/Custom%20NeoPixel%20Matrix/build-15.jpg)
 
-20
+In this third and fourth, and fifth photos you can see that I was crossing the data out lead from the left LED with the data in lead from the right LED, then touching the crossing point with a bit of solder, then cutting of the excess leads.  This was the most time consuming part as I had to do them one at a time, or else the leads would get in the way of each other.  Also, I found that pulling the leads back to a 45 degree angle really helped keep me straight and helped with keeping the leads of of the way of the ground leads in the next step.
+
+photo 3
 ![build-20](https://raw.githubusercontent.com/wryan67/udd_rpi_lib/master/readme/Custom%20NeoPixel%20Matrix/build-20.jpg)
 
-30
+photo 4
 ![build-30](https://raw.githubusercontent.com/wryan67/udd_rpi_lib/master/readme/Custom%20NeoPixel%20Matrix/build-30.jpg)
 
-45
+photo 5
+![build-40](https://raw.githubusercontent.com/wryan67/udd_rpi_lib/master/readme/Custom%20NeoPixel%20Matrix/build-40.jpg)
+
+
+In the sixth photo, you can see the top bridge I made using the ground leds, bending each one in an L shape across the top to meet the next ground lead in the row.
+
+photo 6
 ![build-45](https://raw.githubusercontent.com/wryan67/udd_rpi_lib/master/readme/Custom%20NeoPixel%20Matrix/build-45.jpg)
 
-50
 ![build-50](https://raw.githubusercontent.com/wryan67/udd_rpi_lib/master/readme/Custom%20NeoPixel%20Matrix/build-50.jpg)
 
-55
-![build-55](https://raw.githubusercontent.com/wryan67/udd_rpi_lib/master/readme/Custom%20NeoPixel%20Matrix/build-55.jpg)
 
 60
 ![build-60](https://raw.githubusercontent.com/wryan67/udd_rpi_lib/master/readme/Custom%20NeoPixel%20Matrix/build-60.jpg)
@@ -43,7 +53,7 @@ Install the NeoPixels.  Through trial and error, I came up with a system that wo
 85
 ![build-85](https://raw.githubusercontent.com/wryan67/udd_rpi_lib/master/readme/Custom%20NeoPixel%20Matrix/build-85.jpg)
 
-Short video
+Short video demo:
 [build-90](https://raw.githubusercontent.com/wryan67/udd_rpi_lib/master/readme/Custom%20NeoPixel%20Matrix/build-90.mp4)
 
 
